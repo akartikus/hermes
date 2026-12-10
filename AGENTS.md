@@ -28,7 +28,7 @@ L'exemple d'organisation d'activités (lieu, participants, budget, météo, disp
 
 Les fondations et la phase recherche/navigation web sont suivies dans `docs/ROADMAP.md`. Points de vigilance actuels :
 - Crédits Google AI Pro activés sur le compte de facturation du projet Hermes ; prépaiement de 5 EUR, recharge automatique désactivée selon la configuration observée. Ne pas supposer que les soldes ou tarifs restent constants.
-- Recherche/extraction web : mode sans clé (`keyless`) de Firecrawl actif par défaut sans clé API ni service supplémentaire ; `ddgs` non installé, `SEARXNG_URL` non configuré. Surveiller d'éventuelles limites de débit.
+- Recherche/extraction web : mode sans clé (`keyless`) actif par défaut, en rotation entre les endpoints gratuits publics Exa, Parallel, Firecrawl et Keenable (sans clé API ni service supplémentaire ; les requêtes et URL partent vers ces tiers sans identifiant utilisateur) ; `ddgs` non installé, `SEARXNG_URL` non configuré. Surveiller d'éventuelles limites de débit.
 - Navigateur local : Google Chrome for Testing `158.0.8127.88` présent dans l'image (`browser.cloud_provider: local`). Parité des toolsets `web` et `browser` confirmée entre `cli` et `api_server` (Webapp).
 - Optimisation des tokens et du cache explicitement reportée.
 - Le starter kit Git a été intégré ; ne pas écraser la configuration fonctionnelle locale (`data/c3po/config.yaml`, `.env`, mémoires) avec les exemples.

@@ -11,7 +11,7 @@ Objectif : remplacer progressivement Muse dans le quotidien, avec des capacites 
 - [x] Acces a la Webapp locale (parite toolsets web/browser verifiee avec CLI)
 
 ## Capacites generales — prochaine phase
-- [x] Recherche web fiable, sources et liens directs (Firecrawl keyless actif par defaut)
+- [x] Recherche web fiable, sources et liens directs (mode keyless actif par defaut : rotation entre les endpoints gratuits Exa, Parallel, Firecrawl et Keenable, sans cle ; le fournisseur affiche par `hermes doctor` varie)
 - [x] Navigation autonome, pages dynamiques (Chromium 158 local; formulaires a tester)
 - [x] Creation et remise de fichiers PDF, Word, Excel et rapports (reportlab, python-docx, openpyxl testes)
 - [x] Mini-applications HTML et interfaces interactives (HTML autonome sans CDN teste; apercu Webapp disponible)
