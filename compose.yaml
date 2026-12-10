@@ -1,0 +1,24 @@
+services:
+  c3po:
+    image: nousresearch/hermes-agent:latest
+    container_name: hermes-c3po
+    restart: unless-stopped
+    command: gateway run
+
+    environment:
+      HERMES_UID: "1000"
+      HERMES_GID: "1000"
+
+    volumes:
+      - ./data/c3po:/opt/data
+
+    ports:
+      - "127.0.0.1:9120:9120"
+
+    shm_size: "1gb"
+
+    deploy:
+      resources:
+        limits:
+          memory: 4G
+          cpus: "2.0"
