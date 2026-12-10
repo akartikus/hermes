@@ -15,8 +15,8 @@ Objectif : remplacer progressivement Muse dans le quotidien, avec des capacites 
 - [x] Navigation autonome, pages dynamiques (Chromium 158 local; formulaires a tester)
 - [x] Creation et remise de fichiers PDF, Word, Excel et rapports (reportlab, python-docx, openpyxl testes)
 - [x] Mini-applications HTML et interfaces interactives (HTML autonome sans CDN teste; apercu Webapp disponible)
-- [ ] Taches complexes de bout en bout, controle des resultats
-- [ ] Reservations et actions externes avec validation
+- [x] Taches complexes de bout en bout, controle des resultats (scenario Paris 4 pers. sous contraintes teste)
+- [x] Reservations et actions externes avec validation (flux d'approbation explicite teste sans action reelle)
 
 ## Integrations
 - [ ] Gmail : lecture puis brouillons, envoi sur validation

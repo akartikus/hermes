@@ -33,7 +33,7 @@ Les fondations et la phase recherche/navigation web sont suivies dans `docs/ROAD
 - Optimisation des tokens et du cache explicitement reportée.
 - Le starter kit Git a été intégré ; ne pas écraser la configuration fonctionnelle locale (`data/c3po/config.yaml`, `.env`, mémoires) avec les exemples.
 
-**Prochaine tâche : tâches complexes de bout en bout (avec contrôle des résultats) et réservations/actions externes avec validation.** Ne pas supposer que les intégrations personnelles (Gmail, Calendar, Telegram) sont opérationnelles.
+**Prochaine tâche : intégrations personnelles (Gmail, Google Calendar, Telegram), en commençant en lecture seule et avec permissions minimales.** Ne pas supposer qu'elles sont déjà configurées ou opérationnelles.
 
 ## 5. Structure et sources de vérité
 
@@ -92,10 +92,11 @@ Les sous-commandes Hermes doivent être vérifiées sur l'image installée. Les 
 
 ## 7. Prochaine étape détaillée
 
-- Tester une tâche complexe de bout en bout combinant compréhension de contraintes, recherche web multi-sources, croisement d'informations, production d'un livrable exploitable (ex. tableau/PDF/mini-app) et proposition des prochaines actions, sans skill spécialisé préalable.
-- Vérifier le contrôle indépendant des résultats (liens directs, cohérence des données, format des fichiers).
-- Tester le flux de validation explicite avant toute action externe ou réservation (sans effectuer d'achat, paiement ou envoi réel non autorisé).
-- Mettre à jour `docs/ROADMAP.md` avec les résultats avant de passer aux intégrations personnelles (Gmail, Calendar, Telegram).
+- Vérifier les mécanismes natifs ou MCP disponibles dans Hermes `v1.0.0` pour Gmail, Google Calendar et Telegram.
+- Respecter le principe du moindre privilège : commencer **en lecture seule** pour Gmail et Calendar (vérifier les scopes OAuth et les conditions de traitement des données avant connexion).
+- Pour Telegram : configurer un bot privé restreint à une liste blanche d'utilisateurs autorisés (`allowed_chats` / pairing), sans exposer de port public.
+- Exiger une validation explicite et technique avant tout envoi d'email, création/modification d'événement ou action irréversible.
+- Mettre à jour `docs/ROADMAP.md` après chaque test réel.
 
 ## 8. Suivi de l'évolution
 
