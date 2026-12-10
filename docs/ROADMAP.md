@@ -1,0 +1,51 @@
+# Feuille de route
+
+Objectif : remplacer progressivement Muse dans le quotidien, avec des capacites transversales plutot que des skills specifiques a chaque situation.
+
+## Fondations (validees par les tests utilisateur)
+- [x] Docker Compose local, C-3PO
+- [x] Gemini 3.8 Flash et credits Google AI Pro
+- [x] SOUL.md
+- [x] Memoire USER.md et MEMORY.md : ecriture autonome et persistance
+- [x] Creation et reutilisation du skill english-practice
+- [x] Acces a la Webapp locale (parite fonctionnelle avec CLI a tester)
+
+## Capacites generales — prochaine phase
+- [ ] Recherche web fiable, sources et liens directs
+- [ ] Navigation autonome, pages dynamiques et formulaires
+- [ ] Creation et remise de fichiers PDF, Word, Excel et rapports
+- [ ] Mini-applications HTML et interfaces interactives
+- [ ] Taches complexes de bout en bout, controle des resultats
+- [ ] Reservations et actions externes avec validation
+
+## Integrations
+- [ ] Gmail : lecture puis brouillons, envoi sur validation
+- [ ] Calendar : lecture puis creation sur validation
+- [ ] Telegram : bot prive, liste d'utilisateurs autorises
+- [ ] Voix : transcription, synthese, conversations en anglais
+- [ ] Services externes et MCP avec permissions minimales
+
+## Autonomie et proactivite
+- [ ] Execution longue et en arriere-plan, reprise et annulation
+- [ ] Taches recurrentes et planifiees, fuseau horaire Europe/Paris
+- [ ] Surveillance de changements, notifications et rappels
+- [ ] Suggestions personnalisees (type Muse Ideas)
+- [ ] Tableau de bord personnel dynamique
+
+## Fiabilite (securite a appliquer des la premiere integration)
+- [ ] Optimisation tokens et cache (reportee volontairement)
+- [ ] Suivi des couts API et limites de depenses
+- [ ] Isolation, permissions, protection contre injections externes
+- [ ] Validation technique des actions sensibles
+- [ ] Sauvegardes chiffrees hors machine et test de restauration
+- [ ] Versions epinglees et procedure de mise a jour/rollback
+
+## Extension
+- [ ] R2-D2 independant : GitHub, SSH, CI/CD, monitoring
+- [ ] Communication inter-agents facultative et controlee
+- [ ] Oracle Cloud Always Free : verifier quotas, capacite ARM64, disponibilite
+- [ ] Tailscale, SSH prive, migration et validation sur VPS
+
+## Critere de validation
+
+Chaque capacite doit faire l'objet d'un test reel et reproductible; une promesse du modele ne suffit pas. L'exemple d'organisation de sorties illustre le niveau d'autonomie attendu, sans constituer un projet specialise.

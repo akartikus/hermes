@@ -1,0 +1,5 @@
+# Future agent: not deployed. Generate actual configuration with Hermes setup.
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  write_approval: true
