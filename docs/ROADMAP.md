@@ -21,7 +21,7 @@ Objectif : remplacer progressivement Muse dans le quotidien, avec des capacites 
 ## Integrations
 - [ ] Gmail : lecture puis brouillons, envoi sur validation
 - [ ] Calendar : lecture puis creation sur validation
-- [ ] Telegram : bot prive, liste d'utilisateurs autorises (10/12/2026 : polling connecte, TELEGRAM_ALLOWED_USERS defini, echange avec l'utilisateur autorise valide ; reste a tester : refus d'un compte non autorise, home channel pour les notifications)
+- [ ] Telegram : bot prive, liste d'utilisateurs autorises (10/12/2026 : polling connecte, TELEGRAM_ALLOWED_USERS defini, echange avec l'utilisateur autorise valide, refus d'un identifiant non autorise observe dans les logs ; toolset Telegram restreint sans terminal/file/code_execution, a tester ; reste : origine du compte refuse a confirmer, home channel pour les notifications)
 - [ ] Voix : transcription, synthese, conversations en anglais
 - [ ] Services externes et MCP avec permissions minimales
 
