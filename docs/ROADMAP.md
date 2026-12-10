@@ -27,9 +27,9 @@ Objectif : remplacer progressivement Muse dans le quotidien, avec des capacites 
 
 ## Autonomie et proactivite
 - [ ] Execution longue et en arriere-plan, reprise et annulation
-- [ ] Taches recurrentes et planifiees, fuseau horaire Europe/Paris (10/12/2026 : fuseau Europe/Paris configure ; job ponctuel cree, execute et livre sur Telegram, message recu ; reste a tester : tache recurrente sur plusieurs jours, reprise apres redemarrage)
+- [ ] Taches recurrentes et planifiees, fuseau horaire Europe/Paris (10/12/2026 : fuseau Europe/Paris configure ; job ponctuel cree, execute et livre sur Telegram, message recu ; reste a tester : tache recurrente sur plusieurs jours, reprise apres redemarrage; point-matinal cree (8h Europe/Paris, livraison Telegram), execution manuelle livree, premier passage automatique attendu le 11/12/2026 ; gestion possible via CLI et page Webapp /cron (job visible, confirme) ; /cron indisponible dans Telegram (cli_only))
 - [ ] Surveillance de changements, notifications et rappels
-- [ ] Suggestions personnalisees (type Muse Ideas)
+- [ ] Suggestions personnalisees (type Muse Ideas) (10/12/2026 : /suggestions et /blueprint existent dans Hermes ; catalogue de 4 suggestions en attente, aucune acceptee ; textes de la commande en anglais ; Gmail/Calendar requis pour la plupart ; reste a tester : acceptation d'une suggestion, suggestions issues de l'usage)
 - [ ] Tableau de bord personnel dynamique
 
 ## Fiabilite (securite a appliquer des la premiere integration)
