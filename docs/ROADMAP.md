@@ -27,7 +27,7 @@ Objectif : remplacer progressivement Muse dans le quotidien, avec des capacites 
 
 ## Autonomie et proactivite
 - [ ] Execution longue et en arriere-plan, reprise et annulation
-- [ ] Taches recurrentes et planifiees, fuseau horaire Europe/Paris
+- [ ] Taches recurrentes et planifiees, fuseau horaire Europe/Paris (10/12/2026 : fuseau Europe/Paris configure ; job ponctuel cree, execute et livre sur Telegram, message recu ; reste a tester : tache recurrente sur plusieurs jours, reprise apres redemarrage)
 - [ ] Surveillance de changements, notifications et rappels
 - [ ] Suggestions personnalisees (type Muse Ideas)
 - [ ] Tableau de bord personnel dynamique
