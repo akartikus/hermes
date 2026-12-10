@@ -8,13 +8,13 @@ Objectif : remplacer progressivement Muse dans le quotidien, avec des capacites 
 - [x] SOUL.md
 - [x] Memoire USER.md et MEMORY.md : ecriture autonome et persistance
 - [x] Creation et reutilisation du skill english-practice
-- [x] Acces a la Webapp locale (parite fonctionnelle avec CLI a tester)
+- [x] Acces a la Webapp locale (parite toolsets web/browser verifiee avec CLI)
 
 ## Capacites generales — prochaine phase
-- [ ] Recherche web fiable, sources et liens directs
-- [ ] Navigation autonome, pages dynamiques et formulaires
-- [ ] Creation et remise de fichiers PDF, Word, Excel et rapports
-- [ ] Mini-applications HTML et interfaces interactives
+- [x] Recherche web fiable, sources et liens directs (Firecrawl keyless actif par defaut)
+- [x] Navigation autonome, pages dynamiques (Chromium 158 local; formulaires a tester)
+- [x] Creation et remise de fichiers PDF, Word, Excel et rapports (reportlab, python-docx, openpyxl testes)
+- [x] Mini-applications HTML et interfaces interactives (HTML autonome sans CDN teste; apercu Webapp disponible)
 - [ ] Taches complexes de bout en bout, controle des resultats
 - [ ] Reservations et actions externes avec validation
 

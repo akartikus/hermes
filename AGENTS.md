@@ -26,13 +26,14 @@ L'exemple d'organisation d'activités (lieu, participants, budget, météo, disp
 
 ## 4. Contexte opérationnel (10 décembre 2026)
 
-Les fondations validées sont suivies dans `docs/ROADMAP.md`. Points de vigilance actuels :
+Les fondations et la phase recherche/navigation web sont suivies dans `docs/ROADMAP.md`. Points de vigilance actuels :
 - Crédits Google AI Pro activés sur le compte de facturation du projet Hermes ; prépaiement de 5 EUR, recharge automatique désactivée selon la configuration observée. Ne pas supposer que les soldes ou tarifs restent constants.
-- La parité complète des outils entre CLI et Webapp n'a pas encore été testée.
+- Recherche/extraction web : mode sans clé (`keyless`) de Firecrawl actif par défaut sans clé API ni service supplémentaire ; `ddgs` non installé, `SEARXNG_URL` non configuré. Surveiller d'éventuelles limites de débit.
+- Navigateur local : Google Chrome for Testing `158.0.8127.88` présent dans l'image (`browser.cloud_provider: local`). Parité des toolsets `web` et `browser` confirmée entre `cli` et `api_server` (Webapp).
 - Optimisation des tokens et du cache explicitement reportée.
 - Le starter kit Git a été intégré ; ne pas écraser la configuration fonctionnelle locale (`data/c3po/config.yaml`, `.env`, mémoires) avec les exemples.
 
-**Prochaine tâche : recherche Internet et navigation autonome.** Les fournisseurs effectifs et les paramètres de la version installée restent à identifier. Aucun service supplémentaire de recherche n'est confirmé comme installé. Ne pas supposer que les autres intégrations sont opérationnelles.
+**Prochaine tâche : tâches complexes de bout en bout (avec contrôle des résultats) et réservations/actions externes avec validation.** Ne pas supposer que les intégrations personnelles (Gmail, Calendar, Telegram) sont opérationnelles.
 
 ## 5. Structure et sources de vérité
 
@@ -91,13 +92,10 @@ Les sous-commandes Hermes doivent être vérifiées sur l'image installée. Les 
 
 ## 7. Prochaine étape détaillée
 
-- Vérifier les sections web, browser et toolsets existantes dans `data/c3po/config.yaml` et les options proposées par Hermes. Ne consulter les secrets qu'en cas de nécessité ; vérifier les noms de variables sans exposer leurs valeurs.
-- Identifier les fournisseurs gratuits ou natifs de recherche et d'extraction disponibles. Privilégier un backend sans clé si suffisamment fiable ; envisager SearXNG ou un fournisseur externe seulement si nécessaire.
-- Vérifier le navigateur local Chromium et ses dépendances dans l'image. Ne pas utiliser le navigateur personnel ni ses cookies. Tester l'accès à une page publique et une interaction sans effet externe.
-- Vérifier que les outils sont disponibles sur la Webapp, pas uniquement dans la CLI.
-- Tester une recherche actuelle avec plusieurs sources et liens directs, l'extraction d'une page et une navigation sur une page dynamique. Vérifier les résultats indépendamment.
-- Tester ensuite une demande générique combinant recherche, comparaison et restitution structurée, sans créer de skill spécialisé à l'avance.
-- Mettre à jour la feuille de route avec les résultats. Ne pas passer aux intégrations personnelles avant de valider les outils et leurs permissions.
+- Tester une tâche complexe de bout en bout combinant compréhension de contraintes, recherche web multi-sources, croisement d'informations, production d'un livrable exploitable (ex. tableau/PDF/mini-app) et proposition des prochaines actions, sans skill spécialisé préalable.
+- Vérifier le contrôle indépendant des résultats (liens directs, cohérence des données, format des fichiers).
+- Tester le flux de validation explicite avant toute action externe ou réservation (sans effectuer d'achat, paiement ou envoi réel non autorisé).
+- Mettre à jour `docs/ROADMAP.md` avec les résultats avant de passer aux intégrations personnelles (Gmail, Calendar, Telegram).
 
 ## 8. Suivi de l'évolution
 
